@@ -1,10 +1,10 @@
 # 😎OI! Prazer, me chamo Lucas!
 *Jaja dev fullstack*
 
-Sou Estudante de CC (ciências da computação), tenho 20 anos, sou de Campina Grande-PB🎍
+Sou Estudante de Engenharia de seftware na UNIfatecie, tenho 20 anos, e sou de Campina Grande-PB🎍
 
-- 🔭 Atualmente estou estudando, e com alguns projetos em preparo para ser codado
-- 🌱 Começando a estudar frameworks do JS
+- 🔭 Atualmente estou estudando, e com alguns projetos em processo de desenvolvimento
+- 🌱 Começando a jornanda para uma carreira grande na área de TI
 ---
 
 🤖Tecnologias que uso atualmente
